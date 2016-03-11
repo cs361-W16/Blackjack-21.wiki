@@ -34,7 +34,7 @@ Confirmation: **Devin** Build takeCard() to add to the players hand. **Nathan** 
 
 Conversation: Allow the user to stop taking cards to shift control over to the dealer.
 
-Confirmation:
+Confirmation: **Devin** created stay so that the player could keep their current hand. The player can see this happen when they use the stay command, which will end their turn and the start the dealers turn.
 
 **Card 7:** As a player, I would like to be able to double-down to that I can bet twice the amount of my original bet and possibly double my winning. 
 
