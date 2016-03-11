@@ -16,7 +16,7 @@ Confirmation: **Devin** The Dealer model has a method to create the Deck.
 
 Conversation: May not be needed, but telling the user whether they beat the dealer would be nice.
 
-Confirmation: 
+Confirmation: **Connor** wrote the methods in Player and Game to handle winning or losing. **Nathan** sacrificed three chickens and one virgin to bind the methods to the front-end.
 
 **Card 4:** As a player, I would like to be able to "hit" to increase the value of my hand.
 
